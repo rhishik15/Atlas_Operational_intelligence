@@ -1,0 +1,13 @@
+gradio
+pypdf
+faiss-cpu
+sentence-transformers
+langchain-community
+langchain-text-splitters 
+langchain-openai
+langchain-core
+python-dotenv
+langchain-huggingface
+pandas
+openpyxl
+requests
